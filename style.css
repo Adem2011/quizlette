@@ -207,3 +207,4 @@ body {
         display: block;
     }
 }
+.quiz-card.geography { border-left: 5px solid var(--accent-color); }
